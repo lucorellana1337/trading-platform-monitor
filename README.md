@@ -30,11 +30,12 @@ python -m venv venv
 3. Activar entorno virtual:
 - En PowerShell:
 ```powershell
-.env\Scripts\Activate.ps1
+.\venv\Scripts\Activate.ps1
+
 ```
 o
 ```powershell
-.env\Scriptsctivate.bat
+.\venv\Scripts\activate.bat
 ```
 
 4. Instalar dependencias:
